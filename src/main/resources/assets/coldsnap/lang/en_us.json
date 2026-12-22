@@ -1,0 +1,10 @@
+{
+  "effect.coldsnap.cold_snap": "Cold Snap",
+  "effect.coldsnap.warmed": "Warmed",
+  "itemGroup.coldsnap": "Cold Snap",
+  "message.coldsnap.getting_cold": "The cold is setting in. Find warmth.",
+  "message.coldsnap.freezing": "You are freezing. Get to a fire.",
+  "message.coldsnap.warming_up": "The warmth is coming back.",
+  "message.coldsnap.season_winter": "Winter has come to these lands.",
+  "message.coldsnap.season_spring": "The thaw has begun."
+}

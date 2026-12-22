@@ -1,0 +1,10 @@
+{
+  "effect.coldsnap.cold_snap": "Przenikliwy chlod",
+  "effect.coldsnap.warmed": "Rozgrzanie",
+  "itemGroup.coldsnap": "Cold Snap",
+  "message.coldsnap.getting_cold": "Zaczyna byc zimno. Znajdz cieplo.",
+  "message.coldsnap.freezing": "Zamarzasz. Idz do ognia.",
+  "message.coldsnap.warming_up": "Cieplo wraca.",
+  "message.coldsnap.season_winter": "Zima przyszla w te strony.",
+  "message.coldsnap.season_spring": "Zaczyna sie odwilz."
+}
